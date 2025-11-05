@@ -1,29 +1,28 @@
-body {
-    font-family: Arial, sans-serif;
+*{
+    color:#0000ff;
+}
+h1{
+    color:#ffff00;
+}
+p{
+    color:chocolate;
+}
+button{
+    color:darkblue;
+    background-color:dark magenta;
+
+}
+body{
+background-color:rgb(12, 206, 240);
 }
 
-library {
-    display: block;
-    margin: 20px;
+#ONE{
+    color: magenta;
 }
-
-book {
-    display: block;
-    margin-bottom: 20px;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    background-color: #f9f9f9;
+#TWO{
+    color: black;
 }
+.tree{
+    color: goldenrod;
 
-title {
-    display: block;
-    font-size: 1.2em;
-    font-weight: bold;
-    margin-bottom: 5px;
-}
-
-author, year, publisher {
-    display: block;
-    margin-bottom: 5px;
 }

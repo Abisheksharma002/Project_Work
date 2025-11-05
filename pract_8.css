@@ -1,0 +1,23 @@
+.loader{height: 200px;
+    width: 200px;
+    background-color:black;
+    border-radius: 50%;
+    border-left:10px dotted white;
+    border-top: 10px dotted pink;
+    border-right:10px dotted violet;
+    border-bottom:10px dotted lightgreen;
+    animation: animation7 2s ease-in-out 0s infinite normal none;
+}
+body{
+    background-color: skyblue
+
+}
+@keyframes animation7{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+
+}

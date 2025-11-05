@@ -1,0 +1,68 @@
+#Box1{
+    height: 100px;
+    width: 200px;
+    background-color: green;
+    font-size: 10px;
+    /*height: 1vh;
+    width: 1vw;*/
+}
+#Box2{
+    height: 50px;
+    width: 50px;
+    /*width:30px;*/
+    margin-left:10%;
+    background-color: yellow;
+    font-size: 2em;
+    width: 3em;
+}
+div{
+    height: 100px;
+    width: 100px;
+    
+}
+body{
+    color: white;
+    font-size: 1.2rem;
+    background-image: url(../../lion_photo.avif);
+    
+}/*
+#box1{
+    position: static;
+    top: 150px;
+}
+#box2{
+    position: relative;
+    top: 200px;
+    left: 30px;
+}
+#box3{
+    position:absolute;
+    top: 150px;
+    left: 140px;
+}
+#box4{
+    position: inherit;
+    z-index:-1;
+
+
+
+}
+#box5{
+    position: fixed;
+    left:450px;
+    top: 0px;
+}
+#box6{
+    position: sticky;
+    top:1px;
+    left: 300px;
+    z-index:-3;
+    
+}*/
+
+
+/*new program starts*/
+#box1{
+    background-image: url(../../lion_photo.avif);
+    background-size:cover;
+}

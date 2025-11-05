@@ -1,0 +1,69 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+p{
+    text-align: center;
+}
+#min{
+    text-align: right;
+    text-decoration: rgb(255,0,255)wavy underline;
+}
+a{
+    text-decoration: none;
+}
+#A{
+    font-weight: default;
+}
+#B{
+    font-weight: lighter;
+}
+#C{
+    font-weight: bolder;
+}
+#D{
+    font-weight: bold;
+}
+#E{
+    font-weight: 100;
+}
+#F{
+    font-weight: 400;
+}
+#G{
+    font-weight: 600;
+}
+#H{
+    font-weight: 900;
+}
+#one{
+    font-family: Arial;
+}
+#two{
+    font-family: 'Franklin Gothic Medium';
+}
+#a{
+    font-size: 40px;
+    line-height: 20px;
+    text-transform: capitalize;
+}
+#b{
+    font-size: 20px;
+    line-height: 10px;
+    text-transform: lowercase;
+}
+#c{
+    font-size: 30px;
+    line-height: 0;
+    text-transform: uppercase;
+}
+#max{text-align: center;
+    text-decoration:#00ffff double underline;
+    text-transform: capitalize;
+}
+#outer{
+    font-size: 25px;
+}
+#inner{
+    font-size: 10px;
+}
