@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assam Kaziranga University</title>
+    <style>
+        body, html { margin: 0; font-family: Arial, sans-serif; }
+        .top-bar { background: #800000; color: white; text-align: center; padding: 10px; }
+        .main-header { display: flex; justify-content: space-between; align-items: center; padding: 20px; border-bottom: 2px solid #800000; }
+        .logo { height: 80px; }
+        .nav-links { display: flex; list-style: none; }
+        .nav-links li { margin: 0 10px; }
+        .nav-links a, .login { text-decoration: none; color: white; padding: 10px 20px; background: #800000; border: none; cursor: pointer; }
+        .accreditation-enquiry { display: flex; justify-content: space-between; padding: 50px; }
+        .accreditation { width: 50%; background: #800000; position: relative; }
+        .accreditation img { width: 100%; height: 100%; object-fit: cover; }
+        .enquiry-form { width: 40%; background: #f7b600; padding: 40px; border-radius: 5px; }
+        .enquiry-form input, .enquiry-form select, .enquiry-form button { margin: 10px 0; padding: 10px; border: none; border-radius: 5px; }
+        .phone-input, .captcha { display: flex; }
+        .phone-input select { width: 30%; }
+        .phone-input input, .captcha input { width: 70%; }
+        .enquiry-form button { background: #333; color: white; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="top-bar">The Assam Kaziranga University</div>
+        <div class="main-header">
+            <img class="logo" src="logo.png" alt="KU Logo">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Academics</a></li>
+                    <li><a href="#">Programs</a></li>
+                    <li><a href="#">Students</a></li>
+                    <li><a href="#">Research</a></li>
+                    <li><a href="#">Admission</a></li>
+                    <li><a href="#">International</a></li>
+                    <li><a href="#">Placement</a></li>
+                    <li><a href="#">IQAC</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </nav>
+            <button class="login">KU LOGIN</button>
+        </div>
+    </header>
+
+    <section class="accreditation-enquiry">
+        <div class="accreditation">
+            <img src="naac_image.png" alt="NAAC B++ Accreditation">
+        </div>
+        <div class="enquiry-form">
+            <h2>ENQUIRE NOW</h2>
+            <form>
+                <input type="text" placeholder="Enter Name" required>
+                <input type="email" placeholder="Enter Email Address" required>
+                <div class="phone-input">
+                    <select><option>+91</option></select>
+                    <input type="tel" placeholder="Enter Mobile Number" required>
+                </div>
+                <select required><option disabled selected>Select State</option></select>
+                <select required><option disabled selected>Select City</option></select>
+                <select required><option disabled selected>Select Course</option></select>
+                <select required><option disabled selected>Select Specialization</option></select>
+                <div class="captcha">
+                    <input type="text" placeholder="d7beb0" required>
+                    <input type="text" placeholder="Enter text as shown" required>
+                </div>
+                <label><input type="checkbox" required> I agree to receive information</label>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+</body>
+</html>
+

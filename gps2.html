@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geolocation Example</title>
+</head>
+<body>
+  <h1>Geolocation Test</h1>
+  <p>Check the console for your location coordinates.</p>
+
+  <script>
+    // Check if Geolocation is available
+    if ("geolocation" in navigator) {
+      // Request the current position
+      navigator.geolocation.getCurrentPosition(
+        (position) => {
+          // Success callback
+          const latitude = position.coords.latitude;
+          const longitude = position.coords.longitude;
+
+          console.log("Latitude:", latitude);
+          console.log("Longitude:", longitude);
+        },
+        (error) => {
+          // Error callback
+          console.error("Error getting location:", error.message);
+        }
+      );
+    } else {
+      console.log("Geolocation is not supported by this browser.");
+    }
+  </script>
+</body>
+</html>
